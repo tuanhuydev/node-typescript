@@ -1,0 +1,5 @@
+# standalone project: stops pnpm from using a parent workspace
+packages:
+  - .
+allowBuilds:
+  unrs-resolver: true
